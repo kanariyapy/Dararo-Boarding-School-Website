@@ -1,12 +1,437 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Message inbox | Our School</title><link rel="stylesheet" href="/css/style.css"></head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply to Dararo Boarding School. Complete the admission form and upload your required documents.">
+    <title>Apply | Dararo Boarding School</title>
+<link rel="stylesheet" href="../css/style.css"></head>
 <body>
-  <header class="site-header"><a class="brand" href="/">Our School admin</a><nav aria-label="Admin navigation"><a href="/">Public website</a><button id="logout-button" type="button" class="secondary">Sign out</button></nav></header>
-  <main>
-    <section class="hero"><div class="topline"><div><p class="eyebrow">Staff area</p><h1>Contact messages</h1></div><button id="refresh-button" type="button">Refresh</button></div><p id="inbox-status" class="status" role="status" aria-live="polite"></p></section>
-    <section class="panel"><div class="table-wrap"><table><thead><tr><th>Status</th><th>Sender</th><th>Subject / message</th><th>Received</th><th>Actions</th></tr></thead><tbody id="messages-body"><tr><td colspan="5">Loading messages…</td></tr></tbody></table></div></section>
-  </main>
-  <script src="/js/inbox.js"></script>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#" class="brand">
+            <div class="brand-logo">📘</div>
+            <div class="brand-text">
+                <h2>DARARO</h2>
+                <h3>BOARDING SCHOOL</h3>
+                <p>Learn · Grow · Build Your Future</p>
+            </div>
+        </a>
+
+        <nav class="navigation">
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Programs</a>
+            <a href="#" class="active">Admission</a>
+            <a href="#">News &amp; Events</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <a href="#application" class="apply-button">✈ Apply Now</a>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="breadcrumb">Home › Admission › Apply to Dararo Boarding School</p>
+            <span class="eyebrow">ADMISSIONS OPEN</span>
+            <h1>Apply to <span>Dararo Boarding School</span></h1>
+            <p class="hero-description">
+                Join a school that builds character, inspires excellence,
+                and opens the door to a brighter future. Complete the
+                application form below to start your journey with us.
+            </p>
+        </div>
+        <div class="hero-image" role="img"
+             aria-label="Students at a school campus"></div>
+    </section>
+
+    <!-- MAIN APPLICATION AREA -->
+    <main class="main-container">
+
+        <!-- LEFT: APPLICATION FORM -->
+        <section class="application-card" id="application">
+
+            <div class="section-heading">
+                <div class="heading-icon">👤</div>
+                <div>
+                    <h2>Application Form</h2>
+                    <p>Please fill in the form carefully with accurate information.
+                       Fields marked <span class="required">*</span> are required.</p>
+                </div>
+            </div>
+
+            <form action="#" method="post" id="admissionForm">
+
+                <!-- PERSONAL INFORMATION -->
+                <div class="form-section-title">
+                    <span>1</span> Personal Information
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">Full Name <span>*</span></label>
+                        <input type="text" id="fullName" name="fullName"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthDate">Date of Birth <span>*</span></label>
+                        <input type="date" id="birthDate" name="birthDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender <span>*</span></label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Select gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="prefer-not-to-say">Prefer not to say</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="grade">Grade Applying For <span>*</span></label>
+                        <select id="grade" name="grade" required>
+                            <option value="">Select grade</option>
+                            <option value="grade-1">Grade 1</option>
+                            <option value="grade-2">Grade 2</option>
+                            <option value="grade-3">Grade 3</option>
+                            <option value="grade-4">Grade 4</option>
+                            <option value="grade-5">Grade 5</option>
+                            <option value="grade-6">Grade 6</option>
+                            <option value="grade-7">Grade 7</option>
+                            <option value="grade-8">Grade 8</option>
+                            <option value="grade-9">Grade 9</option>
+                            <option value="grade-10">Grade 10</option>
+                            <option value="grade-11">Grade 11</option>
+                            <option value="grade-12">Grade 12</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span>*</span></label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="+251 9XX XXX XXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span>*</span></label>
+                        <input type="email" id="email" name="email"
+                               placeholder="example@gmail.com" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="address">Address <span>*</span></label>
+                        <input type="text" id="address" name="address"
+                               placeholder="Your current address" required>
+                    </div>
+                </div>
+
+                <!-- ACADEMIC INFORMATION -->
+                <div class="form-section-title">
+                    <span>2</span> Academic Information
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="previousSchool">Previous School (if any)</label>
+                        <input type="text" id="previousSchool"
+                               name="previousSchool"
+                               placeholder="Enter school name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="remarks">Remarks (Optional)</label>
+                        <textarea id="remarks" name="remarks" rows="3"
+                                  placeholder="Any additional information..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guardianName">Parent/Guardian Name <span>*</span></label>
+                        <input type="text" id="guardianName" name="guardianName"
+                               placeholder="Enter parent or guardian name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guardianPhone">Guardian Phone <span>*</span></label>
+                        <input type="tel" id="guardianPhone" name="guardianPhone"
+                               placeholder="+251 9XX XXX XXX" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="relationship">Relationship to Student <span>*</span></label>
+                        <select id="relationship" name="relationship" required>
+                            <option value="">Select relationship</option>
+                            <option value="father">Father</option>
+                            <option value="mother">Mother</option>
+                            <option value="guardian">Legal Guardian</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="source">How did you hear about us? <span>*</span></label>
+                        <select id="source" name="source" required>
+                            <option value="">Select an option</option>
+                            <option value="friend">Friend or Family</option>
+                            <option value="social-media">Social Media</option>
+                            <option value="website">School Website</option>
+                            <option value="school-visit">School Visit</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="form-note">
+                    Please review your information before continuing to the
+                    document upload section.
+                </p>
+
+                <button type="button" class="next-button"
+                        onclick="document.getElementById('documents').scrollIntoView({behavior:'smooth'})">
+                    Continue to Documents <span>→</span>
+                </button>
+
+            </form>
+        </section>
+
+        <!-- RIGHT: SEPARATE DOCUMENT UPLOAD SECTION -->
+        <section class="documents-card" id="documents">
+
+            <div class="section-heading">
+                <div class="heading-icon upload-icon">⇧</div>
+                <div>
+                    <h2>Choose File</h2>
+                    <p>Upload the required documents for your application.</p>
+                </div>
+            </div>
+
+            <div class="upload-list">
+
+                <!-- STUDENT PHOTO -->
+                <div class="upload-item">
+                    <div class="file-icon">▧</div>
+                    <div class="file-description">
+                        <h3>1. Student Photograph <span class="required">*</span></h3>
+                        <p>A recent passport-size photo of the student.</p>
+                        <small>JPG, PNG (Max 5 MB)</small>
+                    </div>
+                    <div class="file-control">
+                        <label for="studentPhoto" class="choose-file">
+                            ⇧ Choose File
+                        </label>
+                        <input type="file" id="studentPhoto" name="studentPhoto"
+                               accept=".jpg,.jpeg,.png" required>
+                        <small class="file-name" id="studentPhotoName">
+                            No file selected
+                        </small>
+                    </div>
+                </div>
+
+                <!-- REPORT CARD -->
+                <div class="upload-item">
+                    <div class="file-icon">▤</div>
+                    <div class="file-description">
+                        <h3>2. Previous School Report Card <span class="required">*</span></h3>
+                        <p>Academic results or transcripts from your previous school.</p>
+                        <small>PDF, JPG, PNG (Max 5 MB)</small>
+                    </div>
+                    <div class="file-control">
+                        <label for="reportCard" class="choose-file">
+                            ⇧ Choose File
+                        </label>
+                        <input type="file" id="reportCard" name="reportCard"
+                               accept=".pdf,.jpg,.jpeg,.png" required>
+                        <small class="file-name" id="reportCardName">
+                            No file selected
+                        </small>
+                    </div>
+                </div>
+
+                <!-- BIRTH CERTIFICATE -->
+                <div class="upload-item">
+                    <div class="file-icon">▤</div>
+                    <div class="file-description">
+                        <h3>3. Birth Certificate</h3>
+                        <p>A copy of the student's birth certificate, if required.</p>
+                        <small>PDF, JPG, PNG (Max 5 MB)</small>
+                    </div>
+                    <div class="file-control">
+                        <label for="birthCertificate" class="choose-file">
+                            ⇧ Choose File
+                        </label>
+                        <input type="file" id="birthCertificate"
+                               name="birthCertificate"
+                               accept=".pdf,.jpg,.jpeg,.png">
+                        <small class="file-name" id="birthCertificateName">
+                            No file selected
+                        </small>
+                    </div>
+                </div>
+
+                <!-- TRANSFER CERTIFICATE -->
+                <div class="upload-item">
+                    <div class="file-icon">▤</div>
+                    <div class="file-description">
+                        <h3>4. Transfer Certificate</h3>
+                        <p>A transfer or leaving certificate, if applicable.</p>
+                        <small>PDF, JPG, PNG (Max 5 MB)</small>
+                    </div>
+                    <div class="file-control">
+                        <label for="transferCertificate" class="choose-file">
+                            ⇧ Choose File
+                        </label>
+                        <input type="file" id="transferCertificate"
+                               name="transferCertificate"
+                               accept=".pdf,.jpg,.jpeg,.png">
+                        <small class="file-name" id="transferCertificateName">
+                            No file selected
+                        </small>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- UPLOAD NOTES -->
+            <div class="upload-notes">
+                <h3>ⓘ Important Notes</h3>
+                <ul>
+                    <li>Make sure all documents are clear and readable.</li>
+                    <li>Accepted file types: PDF, JPG and PNG.</li>
+                    <li>Maximum file size: 5 MB per document.</li>
+                    <li>Upload only documents requested by the school.</li>
+                </ul>
+            </div>
+
+            <!-- AGREEMENT AND SUBMIT -->
+            <div class="submit-area">
+                <label class="agreement">
+                    <input type="checkbox" id="terms" required>
+                    <span>I confirm that the information provided is accurate.</span>
+                </label>
+
+                <button type="button" class="submit-button" id="submitApplication">
+                    ✈ Submit Application
+                </button>
+
+                <p class="security-note">
+                    🔒 Your information should be handled securely by the school.
+                </p>
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-main">
+
+            <a href="#" class="brand footer-brand">
+                <div class="brand-logo">📘</div>
+                <div class="brand-text">
+                    <h2>DARARO</h2>
+                    <h3>BOARDING SCHOOL</h3>
+                    <p>Learn · Grow · Build Your Future</p>
+                </div>
+            </a>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#">About Us</a>
+                <a href="#">Programs</a>
+                <a href="#">Admission</a>
+                <a href="#">News &amp; Events</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p>📍 Dararo, Ethiopia</p>
+                <p>☎ +251 9XX XXX XXX</p>
+                <p>✉ info@dararo-boarding.edu.et</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                    <a href="#" aria-label="Telegram">➤</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Dararo Boarding School. All rights reserved.</p>
+            <p>Education Today · Leaders Tomorrow</p>
+        </div>
+    </footer>
+
+    <!-- FILE DISPLAY AND BASIC VALIDATION -->
+    <script>
+        const uploadFields = [
+            { id: "studentPhoto", display: "studentPhotoName" },
+            { id: "reportCard", display: "reportCardName" },
+            { id: "birthCertificate", display: "birthCertificateName" },
+            { id: "transferCertificate", display: "transferCertificateName" }
+        ];
+
+        uploadFields.forEach(function (field) {
+            const input = document.getElementById(field.id);
+            const display = document.getElementById(field.display);
+
+            input.addEventListener("change", function () {
+                const file = input.files[0];
+
+                if (!file) {
+                    display.textContent = "No file selected";
+                    return;
+                }
+
+                if (file.size > 5 * 1024 * 1024) {
+                    alert("Please choose a file smaller than 5 MB.");
+                    input.value = "";
+                    display.textContent = "No file selected";
+                    return;
+                }
+
+                display.textContent = file.name;
+            });
+        });
+
+        document.getElementById("submitApplication")
+            .addEventListener("click", function () {
+                const form = document.getElementById("admissionForm");
+                const message = document.getElementById("formMessage");
+                const terms = document.getElementById("terms");
+
+                if (!form.reportValidity()) {
+                    message.textContent =
+                        "Please complete the required application fields.";
+                    message.className = "form-message error";
+                    return;
+                }
+
+                if (!terms.checked) {
+                    message.textContent =
+                        "Please confirm the information is accurate.";
+                    message.className = "form-message error";
+                    terms.focus();
+                    return;
+                }
+
+                message.textContent =
+                    "The form is complete. Connect the school admission backend to submit your application.";
+                message.className = "form-message";
+            });
+    </script>
+
 </body>
 </html>
+
