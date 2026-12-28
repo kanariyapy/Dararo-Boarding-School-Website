@@ -164,16 +164,15 @@ button {
 
 .about-hero {
     width: 100%;
-    height: 195px;
+    height: 300px;
     background:
         linear-gradient(
             90deg,
-            rgba(220,237,255,0.98) 0%,
-            rgba(220,237,255,0.85) 30%,
+            rgba(220, 237, 255, 0.916) 0%,
+            rgba(228, 239, 250, 0.785) 30%,
             rgba(220,237,255,0.05) 70%
         ),
-        url("images/school-building.jpg");
-
+url("https://dararoschool.net/web/dararo-12.jpg");
     background-position: center;
     background-size: cover;
     display: flex;
@@ -381,16 +380,15 @@ button {
 
 .news-hero {
     width: 100%;
-    height: 190px;
-
+     height: 300px;
     background:
         linear-gradient(
             90deg,
-            rgba(218,235,255,0.98) 0%,
-            rgba(218,235,255,0.90) 30%,
-            rgba(218,235,255,0.05) 70%
+           rgba(220, 237, 255, 0.916) 0%,
+            rgba(228, 239, 250, 0.785) 30%,
+            rgba(220,237,255,0.05) 70%
         ),
-        url("images/school-building.jpg");
+url("https://scontent.fadd1-1.fna.fbcdn.net/v/t39.99422-6/799601790_2379161339578849_8130087472258050428_n.png?stp=dst-jpg_tt6&cstp=mx1280x720&ctp=s1280x720&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHCRTdPXFVMq8R4w5j3sL4mqzTYL-PeQ7GrNNgv495DsWuD0_mPFj6YNsxkK65EIMovIP5HB5dit4WNwPGcaze9&_nc_ohc=Yrj-baExXbYQ7kNvwExiofz&_nc_oc=AdphnCsYGTCW0NHdYmnWAjkEiZ7T3jWFSVs4oLL3Hy9A67xZp8_Sig2EgJzHsNzCek4&_nc_zt=14&_nc_ht=scontent.fadd1-1.fna&_nc_gid=pkQn852UxM38_s3Crgju5A&_nc_ss=7b3a8&oh=00_AQYX7mSffmbZ1mQ-Zvfo1k0s3333kGLRKgZaVLFx8B1SKw&oe=6B387E88");
 
     background-position: center;
     background-size: cover;
